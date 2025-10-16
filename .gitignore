@@ -1,0 +1,25 @@
+# Windows
+desktop.ini
+Thumbs.db
+
+# Node
+node_modules/
+GM_Biblioteca/node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Builds and caches
+dist/
+build/
+.cache/
+.tmp/
+
+# Env files
+.env
+.env.*.local
+
+# Editors/OS
+.vscode/
+.DS_Store
+
